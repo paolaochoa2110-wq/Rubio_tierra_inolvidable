@@ -1,0 +1,55 @@
+/* Evitar scroll horizontal en móviles por elementos decorativos */
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+/* Contenedor del Escudo: Mantiene proporción 500x650 en cualquier pantalla */
+.escudo-container {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 500 / 650;
+    height: auto;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+    .escudo-container {
+        max-width: 580px;
+    }
+}
+
+/* Contenedor específico para la Bandera (Proporción rectangular 3:2) */
+.bandera-container {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    aspect-ratio: 3 / 2;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* Clases base para las piezas interactivas */
+.pieza-escudo {
+    position: absolute;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+}
+
+.pieza-escudo:hover {
+    transform: scale(1.05);
+    filter: brightness(1.05);
+    z-index: 50;
+}
+
+.pieza-simple {
+    position: absolute;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.pieza-simple:hover {
+    transform: scale(1.05);
+    z-index: 40;
+}

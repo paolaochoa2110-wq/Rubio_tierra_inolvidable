@@ -1,0 +1,62 @@
+/* Contenedor principal del pergamino único y expandible */
+.pergamino-container {
+    position: relative;
+    width: 96%;
+    max-width: 750px;
+    margin: 20px auto;
+    
+    background-image: url('../Himno/Himn.png');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+}
+
+/* Área de escritura centrada dentro del área clara del papel */
+.pergamino-texto {
+    position: relative;
+    width: 64%; /* Evita que las letras se salgan por los bordes rotos en móvil */
+    
+    /* Espacio suficiente arriba y abajo para librar los cilindros de madera */
+    padding-top: 135px; 
+    padding-bottom: 135px;
+    padding-left: 2%;
+    padding-right: 2%;
+    
+    font-family: 'Georgia', serif;
+    color: #2c1d0c;
+    font-size: 13.5px;
+    line-height: 1.65;
+    text-align: center;
+    
+    outline: none;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+/* Ajustes para tablets y computadoras */
+@media (min-width: 640px) {
+    .pergamino-container {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    .pergamino-texto {
+        width: 72%;
+        padding-top: 120px;
+        padding-bottom: 120px;
+        font-size: 17px;
+        line-height: 1.8;
+    }
+}
+
+.pergamino-texto:focus {
+    background-color: rgba(255, 248, 220, 0.12);
+    border-radius: 4px;
+}
+
+h1 {
+    text-align: center;
+}

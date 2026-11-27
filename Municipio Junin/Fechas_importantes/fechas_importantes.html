@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fechas Importantes</title>
+    <link rel="stylesheet" href="Css_fechas_importantes/fechas_importantes.css">
+    <link rel="stylesheet" href="Css_fechas_importantes/carruselDesdearribaDaabI.css">
+    <link rel="stylesheet" href="Css_fechas_importantes/carrusel2.css">
+    <link rel="stylesheet" href="Css_fechas_importantes/style.css">
+</head>
+<body>
+    
+<header>
+    <img src="fechas_importantes/Logo Rubio historia.png">
+
+<!-- Etiqueta de audio oculta con reproducción en bucle (loop) -->
+<audio id="audioFondo" src="Audio_fechas_importantes/Rubio_fechas_importantes.mp3" preload="auto" loop></audio>
+
+<!-- Botón interactivo flotante para silenciar o reproducir -->
+<button id="btnAudio" class="audio-control" aria-label="Controlar audio">
+    <!-- Ícono de encendido (sonido) -->
+    <svg id="iconoSonido" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+    <!-- Ícono de mudo -->
+    <svg id="iconoMudo" class="oculto" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+</button>
+  </header>
+
+<!-- ========================================== -->
+<!-- 1. CARRUSEL 3D (SOLO PARA COMPUTADORA/LAPTOP) -->
+<!-- ========================================== -->
+<div class="carousel-container solo-pc">
+    <div class="carousel-track" id="carouselTrack">
+        <!-- Ítem 1 -->
+        <div class="carousel-item"><img src="fechas_importantes/H1.jpeg" alt="Paisaje 1"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H2.jpeg" alt="Paisaje 2"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H3.jpeg" alt="Paisaje 3"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H5.jpeg" alt="Paisaje 4"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H6.jpeg" alt="Paisaje 5"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H7.jpeg" alt="Paisaje 6"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H8.jpeg" alt="Paisaje 7"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H9.jpeg" alt="Paisaje 8"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H10.jpeg" alt="Paisaje 9"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H11.jpeg" alt="Paisaje 10"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H12.jpeg" alt="Paisaje 11"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H13.jpeg" alt="Paisaje 12"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H14.jpeg" alt="Paisaje 13"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H15.jpeg" alt="Paisaje 14"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H16.jpeg" alt="Paisaje 15"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H17.jpeg" alt="Paisaje 16"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H18.jpeg" alt="Paisaje 17"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H19.jpeg" alt="Paisaje 18"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H20.jpeg" alt="Paisaje 19"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H21.jpeg" alt="Paisaje 20"></div>
+        <div class="carousel-item"><img src="fechas_importantes/H22.jpeg" alt="Paisaje 21"></div>
+    </div>
+</div>
+
+<!-- ========================================== -->
+<!-- 2. CARRUSEL NORMAL (SOLO PARA TELÉFONOS)     -->
+<!-- ========================================== -->
+<section id="carrusel-telefono-container" class="solo-movil">
+    <div class="mi-carrusel-puro">
+        <div class="carrusel-track-puro" id="trackMovil">
+            <div class="carrusel-item-puro active"><img src="fechas_importantes/H1.jpeg" alt="1"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H2.jpeg" alt="2"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H3.jpeg" alt="3"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H5.jpeg" alt="4"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H6.jpeg" alt="5"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H7.jpeg" alt="6"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H8.jpeg" alt="7"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H9.jpeg" alt="8"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H10.jpeg" alt="9"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H11.jpeg" alt="10"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H12.jpeg" alt="11"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H13.jpeg" alt="12"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H14.jpeg" alt="13"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H15.jpeg" alt="14"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H16.jpeg" alt="15"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H17.jpeg" alt="16"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H18.jpeg" alt="17"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H19.jpeg" alt="18"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H20.jpeg" alt="19"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H21.jpeg" alt="20"></div>
+            <div class="carrusel-item-puro"><img src="fechas_importantes/H22.jpeg" alt="21"></div>
+        </div>
+        <!-- Puntos indicadores para el teléfono -->
+        <div class="carrusel-puntos" id="puntosMovil"></div>
+    </div>
+</section>
+  <div class="timeline-item">
+    <div class="timeline-fold fold-red">
+      <span class="year">1716</span>
+      <div class="fold-flap"></div>
+    </div>
+    <div class="timeline-content">
+      <h3>27 de febrero</h3>
+      <button class="btn-leer" data-modal="modal-1716">LEER MÁS</button>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fold fold-blue">
+      <span class="year">1794</span>
+      <div class="fold-flap"></div>
+    </div>
+    <div class="timeline-content">
+      <h3>09 de Diciembre</h3>
+      <button class="btn-leer" data-modal="modal-1794">LEER MÁS</button>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fold fold-red">
+      <span class="year">1810</span>
+      <div class="fold-flap"></div>
+    </div>
+    <div class="timeline-content">
+      <h3>En el Primer Trimestre </h3>
+      <p></p>
+      <button class="btn-leer" data-modal="modal-1810">LEER MÁS</button>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fold fold-red">
+      <span class="year">1863</span>
+      <div class="fold-flap"></div>
+    </div>
+    <div class="timeline-content">
+      <h3>El 03 de Octubre</h3>
+      <button class="btn-leer" data-modal="modal-1863">LEER MÁS</button>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fold fold-blue">
+      <span class="year">1864</span>
+      <div class="fold-flap"></div>
+    </div>
+    <div class="timeline-content">
+      <h3>El 03 de octubre</h3>
+      <button class="btn-leer" data-modal="modal-1864">LEER MÁS</button>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fold fold-red">
+      <span class="year">1868</span>
+      <div class="fold-flap"></div>
+    </div>
+    <div class="timeline-content">
+      <h3>22 de Agosto</h3>
+      <button class="btn-leer" data-modal="modal-1868">LEER MÁS</button>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fold fold-blue">
+      <span class="year">1874</span>
+      <div class="fold-flap"></div>
+    </div>
+    <div class="timeline-content">
+      <h3>06 de Agosto</h3>
+      <button class="btn-leer" data-modal="modal-1874">LEER MÁS</button>
+    </div>
+  </div>
+
+<div class="timeline-item">
+    <div class="timeline-fold fold-red">
+      <span class="year">1882</span>
+      <div class="fold-flap"></div>
+    </div>
+    <div class="timeline-content">
+      <h3>1 de Abril </h3>
+      <button class="btn-leer" data-modal="modal-1882">LEER MÁS</button>
+    </div>
+  </div>
+
+<div class="timeline-item">
+    <div class="timeline-fold fold-blue">
+      <span class="year">1883</span>
+      <div class="fold-flap"></div>
+    </div>
+    <div class="timeline-content">
+      <h3>18 de Agosto</h3>
+      <button class="btn-leer" data-modal="modal-1883">LEER MÁS</button>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fold fold-red">
+      <span class="year">1885</span>
+      <div class="fold-flap"></div>
+    </div>
+    <div class="timeline-content">
+      <h3>El 09 de junio</h3>
+      <button class="btn-leer" data-modal="modal-1885">LEER MÁS</button>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fold fold-blue">
+      <span class="year">1944</span>
+      <div class="fold-flap"></div>
+    </div>
+    <div class="timeline-content">
+      <h3>9 de Diciembre</h3>
+      <button class="btn-leer" data-modal="modal-1944">LEER MÁS</button>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-fold fold-red">
+      <span class="year">1994</span>
+      <div class="fold-flap"></div>
+    </div>
+    <div class="timeline-content">
+      <h3>09 De Diciembre</h3>
+      <button class="btn-leer" data-modal="modal-1994">LEER MÁS</button>
+    </div>
+  </div>
+
+</section>
+
+<div id="modal-1716" class="game-modal">
+  <div class="modal-content">
+    <button class="close-btn">&times;</button>
+    <h2>27 de febrero de 1716:</h2>
+    <p>Doña Maria Cañas de Trujillo vende la hacienda La Yegüera al Capitán Don Diego Omaña Rivadeneyra.</p>
+  </div>
+</div>
+
+<div id="modal-1794" class="game-modal">
+  <div class="modal-content">
+    <button class="close-btn">&times;</button>
+    <h2>09 de Diciembre de 1794:</h2>
+    <p>Compra del Fundo La Yegüera por Don Gervasio Rubio a Don Miguel Antonio Omaña, se designa como la presunta Fundación de la ciudad de Rubio.</p>
+  </div>
+</div>
+
+<div id="modal-1810" class="game-modal">
+  <div class="modal-content">
+    <button class="close-btn">&times;</button>
+    <h2>En el Primer Trimestre de 1810:</h2>
+    <p>El IV Obispo de la Diócesis de Mérida la erige en Vice-Parroquia, bajo la advocación de Santa Bárbara, en honor a Doña Bárbara Maldonado de Rubio, esposa de Don Gervasio Rubio.</p>
+  </div>
+</div>
+
+<div id="modal-1863" class="game-modal">
+  <div class="modal-content">
+    <button class="close-btn">&times;</button>
+    <h2>El 03 de Octubre de 1863:</h2>
+    <p>Se solicitó elevar la Parroquia Rubio a Distrito Rubio.</p>
+  </div>
+</div>
+
+<div id="modal-1864" class="game-modal">
+  <div class="modal-content">
+    <button class="close-btn">&times;</button>
+    <h2>El 03 de octubre de 1864:</h2>
+    <p>Es elevada oficialmente la Parroquia Rubio al rango de Distrito Rubio, y se el anexa la Parroquia Libertad.</p>
+  </div>
+</div>
+
+<div id="modal-1868" class="game-modal">
+  <div class="modal-content">
+    <button class="close-btn">&times;</button>
+    <h2>22 de Agosto de 1868:</h2>
+    <p>El VIII Obispo de la Diócesis de Mérida, Monseñor Juan Hilario Bosset, erige la vice-Parroquia Santa Bárbara a Parroquia Santa Bárbara.</p>
+  </div>
+</div>
+
+<div id="modal-1874" class="game-modal">
+  <div class="modal-content">
+    <button class="close-btn">&times;</button>
+    <h2>06 de Agosto de 1874:</h2>
+    <p>En ocasión de celebrarse los 50 años de la gloriosa batalla de Junín, en la República del Perú, en la que triunfó el padre de la Patria Simón Bolívar, sore el General realista José Canterac, el Poder Legislativo del Estado denominaron al Distrito Rubio, en Distrito Junín.</p>
+  </div>
+</div>
+
+<div id="modal-1882" class="game-modal">
+  <div class="modal-content">
+    <button class="close-btn">&times;</button>
+    <h2>01 de Abril de 1882:</h2>
+    <p>La Parroquia Libertad es agregada al Distrito Junín, más tarde pasóo a ser del mjunicipio Capacho.</p>
+  </div>
+</div>
+
+<div id="modal-1883" class="game-modal">
+  <div class="modal-content">
+    <button class="close-btn">&times;</button>
+    <h2>18 de Agosto de 1883:</h2>
+    <p>Fue el Decreto Ejecutivo del General Antonio Guzmán Blanco, donde se crea el Territorio Federal Armisticio, entidad autónoma de la cual se desmembró de su territoio a los Distritos, Junín y Bolívar, Municipio Córdoba del Estado Táchira, a Pedraza, del Estado Barinas,
+      Municipio Páez del Estado Apure, para que colombianos y venezolanos pudieran vivir en dicho Territorio Federal Armisticio, se nombró Administrador al Coronel Leonardo Canal para que explotara la Quinta y riquezas minerales y fundara dos pueblos El Coronel y Delicias, 
+      luego de 7 años no cumplió con lo encomendado; el 13 de Mayo de 1890, dicha figura territorial fue eliminada y LA JABONOSA, conocida más tarde como DELICIAS pasó a ser parte del Distrito Junín.
+    </p>
+  </div>
+</div>
+
+<div id="modal-1885" class="game-modal">
+  <div class="modal-content">
+    <button class="close-btn">&times;</button>
+    <h2>El 09 de junio de 1885:</h2>
+    <p>La Diputación de Mérida, tomando en cuenta la importancia y desarrollo de nuestra Comarca de Rubio , crea oficialmente el MUNICIPIO RUBIO.</p>
+  </div>
+</div>
+
+<div id="modal-1944" class="game-modal">
+  <div class="modal-content">
+    <button class="close-btn">&times;</button>
+    <h2>09 de Diciembre de 1944:</h2>
+    <p>Se celebró el SESQUICENTENARIO DE RUBIO. El gran Poeta Andrés Eloy Blanco al momento de coronar la reina dijo: "Blanca como la Democracia y Bella como la Revolución"</p>
+    <img src="fechas_importantes/Blanca Uzcategui.jfif" alt="Reina de Rubio y del Café 1944" class="Blanca">
+  </div>
+</div>
+
+<div id="modal-1994" class="game-modal">
+  <div class="modal-content">
+    <button class="close-btn">&times;</button>
+    <h2>El 09 de junio de 1885:</h2>
+    <p>El Bicentenario de Rubio</p>
+    <img src="fechas_importantes/Rosa Elena.jfif" alt="Reina del Bicentenario" class="Blanca">
+  </div>
+</div>
+
+<div class="parrafo">
+    <p>El RUBIO DEL AYER:
+    </p>
+</div>
+
+<section id="carrusel-contenedor">
+    <div class="carrusel-ayer-container">
+        <div class="track-ayer" id="trackAyer">
+            <div class="item-ayer active"><img src="fechas_importantes/A1.jpeg" alt="Imagen 1"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A2.jpeg" alt="Imagen 2"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A3.jpeg" alt="Imagen 3"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A4.jpeg" alt="Imagen 4"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A5.jpeg" alt="Imagen 5"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A6.jpeg" alt="Imagen 6"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A7.jpeg" alt="Imagen 7"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A8.jpeg" alt="Imagen 8"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A9.jpeg" alt="Imagen 9"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A10.jpeg" alt="Imagen 10"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A11.jpeg" alt="Imagen 11"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A12.jpeg" alt="Imagen 12"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A13.jpeg" alt="Imagen 13"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A14.jpeg" alt="Imagen 14"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A15.jpeg" alt="Imagen 15"></div>
+            <div class="item-ayer"><img src="fechas_importantes/A16.jpeg" alt="Imagen 16"></div>
+        </div>
+        
+        <!-- Puntos indicadores independientes -->
+        <div class="puntos-ayer"></div>
+    </div>
+</section>
+
+<footer class="w-full mt-[0px] relative z-40">
+        <div style="text-align: center; padding: 20px 0;">
+            <a href="../municipio_junin.html" style="display: inline-flex; align-items: center; gap: 10px; background-color: #19027e; color: #d8c774; font-family: Arial, sans-serif; font-weight: bold; padding: 12px 30px; border-radius: 50px; text-decoration: none; border: 2px solid #d8c253; box-shadow: 0 4px 12px rgba(0,0,0,0.2); transition: all 0.3s ease;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+                Regresar a la Editorial del Municipio
+            </a>
+        </div>
+    </footer>
+
+<script src="Js_fechas_importantes/fechas_importantes.js"></script>
+<script src="Js_fechas_importantes/carruselDesddearribaDaabI.js"></script>
+<script src="Js_fechas_importantes/audios.js"></script>
+<script src="Js_fechas_importantes/carrusel2.js"></script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Municipio Junín - Rubio, Tierra Inolvidable</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #13240d 0%, #3e4a1a 45%, #7a8a2d 75%, #0e7490 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+    <link rel="stylesheet" href="css/audios.css">
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans selection:bg-cyan-500 selection:text-white">
+
+    <!-- 1. HERO BANNER PRINCIPAL -->
+    <header class="hero-gradient text-white relative overflow-hidden py-20 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12 relative z-10">
+            <div class="max-w-xl">
+                <h1 class="text-4xl md:text-6xl font-black mt-4 mb-6 leading-tight">Municipio Junín <br><span class="text-yellow-300">Estado Táchira</span></h1>
+                <p class="text-lg text-gray-200 mb-8 leading-relaxed">
+                    Descubre la historia, geografía, cultura, parroquias y el orgullo de nuestra tierra cafetera y cuna de la industria petrolera venezolana.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#datos" class="bg-yellow-400 text-gray-900 font-bold px-6 py-3 rounded-full shadow-lg hover:bg-yellow-300 transition">Explorar Datos</a>
+                    <a href="" class="border-2 border-white text-white font-bold px-6 py-3 rounded-full hover:bg-white hover:text-gray-900 transition">Volver al Inicio</a>
+                </div>
+            </div>
+            <div class="w-full md:w-1/2">
+                <div class="bg-white/10 backdrop-blur-md p-4 rounded-3xl border border-white/20 shadow-2xl">
+                    <img src="imagenes/Captura de pantalla 2026-10-25 185430.png" alt="Iglesia Santa Bárbara de Rubio" class="rounded-2xl w-full h-[320px] object-cover shadow-md">
+                </div>
+            </div>
+        </div>
+
+         <audio id="audioFondo" src="audio/Municipio_Junin.mp3" preload="auto" loop></audio>
+
+        <button id="btnAudio" class="audio-control" aria-label="Controlar audio">
+            <svg id="iconoSonido" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+            <svg id="iconoMudo" class="oculto" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+        </button>
+    </header>
+
+    <!-- 2. SECCIÓN DE DATOS GENERALES Y MAPA -->
+    <section id="datos" class="py-16 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-[#1e2e13]">Datos Generales del Municipio</h2>
+            <p class="text-gray-600 mt-2">Información demográfica, geográfica y territorial de Junín</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            <div class="bg-white p-8 rounded-2xl shadow-md border-t-4 border-[#5c6b24] text-center card-hover">
+                <div class="text-4xl text-[#5c6b24] mb-4"><i class="fa-solid fa-users"></i></div>
+                <h3 class="font-bold text-xl mb-2 text-gray-800">Población Estimada</h3>
+                <p class="text-gray-600">Más de 150,000 habitantes aproximadamente, distribuidos en esta zona andina de gran movimiento comercial y agrícola.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-md border-t-4 border-yellow-500 text-center card-hover">
+                <div class="text-4xl text-yellow-500 mb-4"><i class="fa-solid fa-map-location-dot"></i></div>
+                <h3 class="font-bold text-xl mb-2 text-gray-800">Parroquias</h3>
+                <p class="text-gray-600">Compuesto por las parroquias urbanas y rurales: <strong>Rubio (Capital), Bramón, La Petrólea y Quinimarí</strong>.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-md border-t-4 border-cyan-600 text-center card-hover">
+                <div class="text-4xl text-cyan-600 mb-4"><i class="fa-solid fa-mountain-sun"></i></div>
+                <h3 class="font-bold text-xl mb-2 text-gray-800">Límites y Geografía</h3>
+                <p class="text-gray-600">Su superficie es de 315 kilómetros cuadrados, a unos 830 m.s.n.m, limitando con:
+                    <br>Norte: Municipio Libertad<br>Sur: Municipio Rafael Urdaneta<br>Este: Municipio Libertad y Córdoba
+                    <br>Oeste: Municipio Bolívar y Urdaneta</p>
+            </div>
+       
+            <!-- Tarjetas con íconos modificados para que no se repitan -->
+            <div class="bg-white p-8 rounded-2xl shadow-md border-t-4 border-cyan-600 text-center card-hover">
+                <div class="text-4xl text-cyan-600 mb-4"><i class="fa-solid fa-earth-americas"></i></div>
+                <h3 class="font-bold text-xl mb-2 text-gray-800">Relieve</h3>
+                <p class="text-gray-600">Caracterizado por presentar un terreno: Montañosos, Terrazas Aluviales, Cerros; Picos y Páramos.<br>
+                    Con un clima tropical lluvioso de sabana.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-md border-t-4 border-yellow-500 text-center card-hover">
+                <div class="text-4xl text-yellow-500 mb-4"><i class="fa-solid fa-signs-post"></i></div>
+                <h3 class="font-bold text-xl mb-2 text-gray-800">Podemos encontrar</h3>
+                <p class="text-gray-600">Las aldeas Alineadero, Cascari, Miraflores, Legía, Escaleras, Barro Amarillo, Bolivia, Jagual, Quiracha, La Pajarita, Villapol, Unión, Vega de la Pipa, Cuquí y Cania.
+                    <br>Centros Poblados que son: Bicentenario, Pozo Azul, Villa Bahareque, Pinar, Bolivia Vieja y Nueva, y El Pórtico.
+                    <br>Y el centro Urbano el Rodeo.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-md border-t-4 border-[#5c6b24] text-center card-hover">
+                <div class="text-4xl text-[#5c6b24] mb-4"><i class="fa-solid fa-water"></i></div>
+                <h3 class="font-bold text-xl mb-2 text-gray-800">Su Hidrografía</h3>
+                <p class="text-gray-600">Cuenta con los ríos Quinimarí, Carapo, Bramoncito, Colorada, El Salado, La Blanca, Legía, Ahumada, Capacha, Lucateva, Yegüera, Cuqui y Cania Chiquita. Además de presentar precipitaciones cercanas a 700 a 3220 m.m media anual.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- 2.1 SECCIÓN DE MAPA DEL MUNICIPIO -->
+        <div class="mt-16 bg-white p-8 rounded-3xl shadow-xl border border-gray-200">
+            <div class="text-center mb-8">
+                <h3 class="text-2xl md:text-3xl font-black text-[#1e2e13]">Mapa del Municipio Junín</h3>
+                <p class="text-gray-600 mt-1">Ubicación y distribución geográfica de nuestra Ciudad Pontálida</p>
+            </div>
+            <!-- Contenedor adaptado para mostrar la imagen vertical completa sin recortes -->
+            <div class="w-full min-h-[650px] bg-gray-50 rounded-2xl overflow-hidden flex items-center justify-center p-4 border-2 border-dashed border-gray-300">
+                <img src="imagenes/Canía (4).png" alt="Mapa del Municipio Junín" class="max-h-[700px] w-auto object-contain drop-shadow-md">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECCIÓN DE PERFILES / HISTORIA DESTACADA (Estilo Tarjetas Modernas) -->
+    <section class="bg-white py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-[#1e2e13]">Símbolos Municipales</h2>
+                <p class="text-gray-600 mt-2">La identidad del rubiense</p>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Tarjeta 1: Tradición Cafetera con Botón de Detalles -->
+                <div class="bg-gradient-to-r from-[#13240d] to-[#3e4a1a] text-white rounded-3xl p-8 flex flex-col md:flex-row items-center gap-8 shadow-xl relative">
+                    <img src="imagenes/Bandera.png" alt="Bandera" class="w-full md:w-1/3 h-56 object-cover rounded-2xl shadow-md">
+                    <div class="flex-1 flex flex-col justify-between h-full">
+                        <div>
+                            <h3 class="text-2xl font-bold mt-2 mb-3">Bandera de La ciudad</h3>
+                        </div>
+                        <div>
+                            <a href="Simbolos/Bandera.html" class="inline-flex items-center gap-2 bg-yellow-400 text-gray-900 font-bold px-5 py-2.5 rounded-full text-sm shadow-md hover:bg-yellow-300 transition transform hover:-translate-y-0.5">
+                                Ver Detalles <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: La Petrólea con Botón de Detalles -->
+                <div class="bg-gradient-to-r from-[#0e7490] to-[#1e2e13] text-white rounded-3xl p-8 flex flex-col md:flex-row-reverse items-center gap-8 shadow-xl">
+                    <img src="imagenes/Escudo.png" alt="La Petrólea" class="w-full md:w-1/3 h-56 object-cover rounded-2xl shadow-md">
+                    <div class="flex-1 flex flex-col justify-between h-full">
+                        <div>
+                            <h3 class="text-2xl font-bold mt-2 mb-3">Escudo de Armas de la ciudad</h3>
+                        </div>
+                        <div>
+                            <a href="Simbolos/Escudo.html" class="inline-flex items-center gap-2 bg-cyan-400 text-gray-900 font-bold px-5 py-2.5 rounded-full text-sm shadow-md hover:bg-cyan-300 transition transform hover:-translate-y-0.5">
+                                Ver Detalles <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 1: Tradición Cafetera con Botón de Detalles -->
+                <div class="bg-gradient-to-r from-[#13240d] to-[#3e4a1a] text-white rounded-3xl p-8 flex flex-col md:flex-row items-center gap-8 shadow-xl relative">
+                    <img src="imagenes/Himno.png" alt="Bandera" class="w-full md:w-1/3 h-56 object-cover rounded-2xl shadow-md">
+                    <div class="flex-1 flex flex-col justify-between h-full">
+                        <div>
+                            <h3 class="text-2xl font-bold mt-2 mb-3">Himno de la Ciudad</h3>
+                        </div>
+                        <div>
+                            <a href="Simbolos/Himno.html" class="inline-flex items-center gap-2 bg-yellow-400 text-gray-900 font-bold px-5 py-2.5 rounded-full text-sm shadow-md hover:bg-yellow-300 transition transform hover:-translate-y-0.5">
+                                Ver Detalles <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-[#1e2e13]">Historia</h2>
+                <p class="text-gray-600 mt-2">Fechas que han resaltado en el pasado de la ciudad</p>
+            </div>
+
+            <div class="space-y-8">
+
+                <!-- Tarjeta 2: La Petrólea con Botón de Detalles -->
+                <div class="bg-gradient-to-r from-[#0e7490] to-[#1e2e13] text-white rounded-3xl p-8 flex flex-col md:flex-row-reverse items-center gap-8 shadow-xl">
+                    <img src="imagenes/A18.jpeg" alt="La Petrólea" class="w-full md:w-1/3 h-56 object-cover rounded-2xl shadow-md">
+                    <div class="flex-1 flex flex-col justify-between h-full">
+                        <div>
+                            <span class="bg-cyan-400 text-gray-900 text-xs font-bold px-3 py-1 rounded-full">Historia</span>
+                            <h3 class="text-2xl font-bold mt-2 mb-3">Fechas Importantes</h3>
+                        </div>
+                        <div>
+                            <a href="Fechas_importantes/fechas_importantes.html" class="inline-flex items-center gap-2 bg-cyan-400 text-gray-900 font-bold px-5 py-2.5 rounded-full text-sm shadow-md hover:bg-cyan-300 transition transform hover:-translate-y-0.5">
+                                Ver Detalles <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FOOTER CON CRÉDITOS, BIBLIOGRAFÍA Y AGRADECIMIENTOS -->
+    <footer class="bg-[#1e2e13] text-white pt-16 pb-12 px-6 border-t-4 border-yellow-400">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
+            
+            <!-- Columna 1: Info del Municipio -->
+            <div>
+                <h3 class="text-xl font-extrabold text-yellow-400 mb-4">Rubio Inolvidable</h3>
+                <p class="text-gray-300 text-sm leading-relaxed">
+                    Proyecto digital dedicado a la preservación, difusión y orgullo del patrimonio cultural, natural e histórico del Municipio Junín, Estado Táchira.
+                </p>
+            </div>
+
+            <!-- Columna 2: Referencia Bibliográfica (Libro) -->
+            <div>
+                <h3 class="text-xl font-extrabold text-yellow-400 mb-4"><i class="fa-solid fa-book-open mr-2"></i>Referencia Bibliográfica</h3>
+                <p class="text-gray-300 text-sm leading-relaxed">
+                    Toda la información histórica, cronológica y documental de toda la página web ha sido recopilada mediante:
+                </p>
+                <p class="text-yellow-200 text-sm font-semibold mt-2 italic bg-black/20 p-3 rounded-lg border border-yellow-400/30">
+                   Rubio del Ayer y Hoy. Autor: Gonzalo Fuentes LaCruz. <br>Rubio, 2010
+                   <br>
+                   <br>
+                   El Templo de Rubio. Autores: Benjamín García Fernandez O.P, Arsenio Gonzalez Cecijo.
+                   <br> San Cristóbal-Venezuela, 1998 
+                </p>
+            </div>
+
+            <!-- Columna 3: Agradecimientos Especiales -->
+            <div>
+                <h3 class="text-xl font-extrabold text-yellow-400 mb-4"><i class="fa-solid fa-heart mr-2"></i>Agradecimientos Especiales</h3>
+                <p class="text-gray-300 text-sm mb-3">Un reconocimiento profundo a quienes nos colaboraron para hacer posible este proyecto:</p>
+                <ul class="space-y-2 text-sm text-gray-200">
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-user-check text-yellow-400"></i> <span><strong>Iván Bonilla</strong> - Cronista Municipal</span></li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-user-check text-yellow-400"></i> <span><strong>Ivonne Montilla</strong> - Coordinador de Archivo</span></li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-user-check text-yellow-400"></i> <span><strong>Brayan Carvajal</strong> - Coordinador Redes</span></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="max-w-6xl mx-auto border-t border-gray-700 pt-6 text-center text-xs text-gray-400">
+            <p>&copy; 2026 Rubio una tierra inolvidable. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/audios.js"></script>
+</body>
+</html>
